@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maria Ramzan - Profile</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="profile-card">
+        <header>
+            <div class="avatar">
+                <img src="avatar.jpg" alt="Maria Ramzan">
+            </div>
+            <h1>Maria Ramzan</h1>
+            <p class="title">Bachelor of Science in Computer Science</p>
+            <p class="subtitle">Passionate about Cybersecurity and Ethical Hacking</p>
+            <div class="contact-info">
+                <span><i class="fas fa-envelope"></i> msf12300@ue.edu.pk</span>
+                <span><i class="fas fa-phone"></i> +92 1234567890</span>
+                <span><i class="fas fa-map-marker-alt"></i> Multan, Pakistan</span>
+            </div>
+        </header>
+
+        <div class="main">
+            <div class="left">
+                <section>
+                    <h2>Skills</h2>
+                    <ul class="skills">
+                        <li>Python</li>
+                        <li>Java</li>
+                        <li>HTML/CSS</li>
+                        <li>SQL</li>
+                        <li>Git</li>
+                        <li>Linux</li>
+                        <li>Networking</li>
+                        <li>Database Management</li>
+                    </ul>
+                </section>
+
+                <section>
+                    <h2>Languages</h2>
+                    <ul class="languages">
+                        <li>Urdu - Native</li>
+                        <li>Saraiki - Fluent</li>
+                        <li>English - Intermediate</li>
+                    </ul>
+                </section>
+
+                <section>
+                    <h2>Certifications</h2>
+                    <ul class="certifications">
+                        <li>MS Office</li>
+                        <li>Microsoft Excel</li>
+                        <li>Microsoft Word</li>
+                        <li>Microsoft PowerPoint</li>
+                    </ul>
+                </section>
+            </div>
+
+            <div class="right">
+                <section>
+                    <h2>About Me</h2>
+                    <p>
+                        I am a dedicated third-year Computer Science student with a strong passion for cybersecurity and Ethical Hacking. 
+                        My academic journey has provided me with a solid foundation in programming, database management, and network security. 
+                        I enjoy solving complex problems and creating innovative solutions through technology.
+                    </p>
+                </section>
+
+                <section>
+                    <h2>Education</h2>
+                    <p><strong>Bachelor of Science in Computer Science</strong></p>
+                    <p>2023 - 2027 | University of Education, Lahore</p>
+                    <p><strong>Relevant Coursework:</strong> Data Structures & Algorithms, Advanced Databases, OOP, Information Security, AI, Networking</p>
+                </section>
+
+                <section>
+                    <h2>Interests</h2>
+                    <ul>
+                        <li>Cybersecurity & Ethical Hacking</li>
+                        <li>AI & Machine Learning</li>
+                    </ul>
+                </section>
+            </div>
+        </div>
+
+        <footer>
+            <p>Connect with me on social media</p>
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-linkedin"></i></a>
+                <a href="#"><i class="fab fa-github"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+            </div>
+        </footer>
+    </div>
+</body>
+</html>
